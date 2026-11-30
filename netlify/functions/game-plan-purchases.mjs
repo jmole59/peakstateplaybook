@@ -1,7 +1,7 @@
 import {createHmac,timingSafeEqual} from 'node:crypto';
 const product='prod_VMHqgkptMAFwQg';
 const upfrontPrice='price_1ULZH6Kqm3Mkt6ysGfyYMryu';
-const instalmentPrice='price_1UPrSrKqm3Mkt6ysOVTh6U1w';
+const instalmentPrices=new Set(['price_1UPrSrKqm3Mkt6ysOVTh6U1w','price_1UVUf2Kqm3Mkt6yspQjzmryV','price_1UhVTCKqm3Mkt6ysjxNFn5fF']);
 const id=v=>typeof v==='string'?v:v?.id||'';
 export function verifyStripe(raw,signature,secret,now=Date.now()){
  const parts=String(signature||'').split(',').map(p=>p.split('=')),t=parts.find(p=>p[0]==='t')?.[1],signatures=parts.filter(p=>p[0]==='v1').map(p=>p[1]);
@@ -25,12 +25,12 @@ export async function normalise(event,settings,fetcher=fetch){
  let pi=id(o.payment_intent),charge=id(o.charge);
  if(!pi&&!charge){let payments=o.payments||await api('invoice_payments?invoice='+encodeURIComponent(o.id)+'&status=paid&limit=100');const paid=payments.data.filter(p=>p.status==='paid');if(payments.has_more||paid.length!==1)throw Error('PAYMENT_LINK_REVIEW');pi=id(paid[0].payment?.payment_intent);charge=id(paid[0].payment?.charge);if(!pi&&!charge)throw Error('PAYMENT_LINK_REVIEW');}
  let enrolment={};
- const eligible=matches.filter(m=>[upfrontPrice,instalmentPrice].includes(m.priceId));
+ const eligible=matches.filter(m=>(m.priceId===upfrontPrice||instalmentPrices.has(m.priceId)));
  if(eligible.length){
   if(eligible.length!==1||matches.length!==1||(eligible[0].line.quantity??1)!==1)throw Error('ENROLMENT_REQUIRES_REVIEW');
   const priceId=eligible[0].priceId,stripeCustomerId=id(o.customer);if(!/^cus_[A-Za-z0-9]+$/.test(stripeCustomerId))throw Error('CUSTOMER_REFERENCE_REQUIRED');
   let enrolmentId=o.id;
-  if(priceId===instalmentPrice){
+  if(instalmentPrices.has(priceId)){
    enrolmentId=id(o.parent?.subscription_details?.subscription||o.subscription||eligible[0].line.subscription);
    if(!enrolmentId){const fresh=await api('invoices/'+encodeURIComponent(o.id));enrolmentId=id(fresh.parent?.subscription_details?.subscription||fresh.subscription);}
    if(!/^sub_[A-Za-z0-9]+$/.test(enrolmentId))throw Error('ENROLMENT_REFERENCE_REQUIRED');
