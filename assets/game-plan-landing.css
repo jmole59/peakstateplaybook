@@ -1,0 +1,79 @@
+.gp-intro {
+  padding: clamp(2.5rem, 6vw, 6rem) 0;
+  background: radial-gradient(ellipse at 85% 45%, #271c12 0%, #100d0a 44%, #090909 75%);
+}
+.gp-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.75rem, 4vw, 4rem);
+}
+.gp-intro .gp-intro-copy h1 {
+  margin: 0 0 .6rem;
+  font-size: clamp(2.4rem, 4.8vw, 4.7rem);
+  line-height: 1;
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.gp-intro .gp-intro-copy h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.4rem, 2.4vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+.gp-intro-copy p, .gp-section-intro, .gp-enrol p {
+  color: #d5cfc5;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.gp-included {
+  display: grid;
+  gap: .5rem;
+  padding-left: 1.2rem;
+  margin: 1.2rem 0 1.5rem;
+  color: #efe9dc;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+.gp-included li::marker { color: var(--gold); }
+.gp-intro-copy .button, .gp-enrol .button { min-height: 48px; }
+.gp-showcase {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d7aa5740;
+  border-radius: 14px;
+  box-shadow: 0 18px 45px #0007;
+}
+.gp-section-intro { max-width: 43rem; margin: .85rem 0 0; }
+.gp-struggle-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.7rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.gp-struggle-list li {
+  padding: clamp(1rem, 2vw, 1.55rem);
+  border: 1px solid #caa45a30;
+  border-radius: 10px;
+  background: #151311;
+}
+.gp-struggle-list h3 { margin: 0 0 .45rem; font-size: 1.15rem; color: #f3d59f; }
+.gp-struggle-list p { margin: 0; color: #d5cfc5; font-size: 1rem; line-height: 1.6; }
+.gp-enrol { text-align: center; }
+.gp-enrol-inner { max-width: 46rem; }
+.gp-enrol h2 { margin: 0 0 1rem; }
+.gp-enrol .gp-price { margin: 1.25rem 0 .1rem; font-size: clamp(2.6rem, 6vw, 4.3rem); font-weight: 800; line-height: 1; }
+.gp-price span { font-size: 1rem; font-weight: 600; color: #d5cfc5; }
+.gp-enrol .button { margin: 1.35rem 0 .6rem; }
+.gp-enrol .gp-guarantee { font-size: .9rem; }
+@media (max-width: 850px) {
+  .gp-intro-grid { grid-template-columns: 1fr; }
+  .gp-showcase { grid-row: 1; }
+  .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 490px) {
+  .gp-struggle-list { grid-template-columns: 1fr; }
+}
