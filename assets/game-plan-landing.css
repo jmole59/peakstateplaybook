@@ -8,6 +8,7 @@
   align-items: center;
   gap: clamp(1.75rem, 4vw, 4rem);
 }
+.gp-intro-copy { text-align: center; }
 .gp-intro-copy .gp-program-name {
   margin: 0 0 .95rem;
   color: #edc780;
@@ -20,11 +21,12 @@
 .gp-intro .gp-intro-copy h1 {
   margin: 0;
   color: #faf5eb;
-  font-size: clamp(2.4rem, 4.4vw, 4.6rem);
+  font-size: clamp(2.15rem, 3.55vw, 3.7rem);
   font-weight: 900;
   line-height: .99;
   letter-spacing: -.055em;
-  text-transform: none;
+  text-wrap: balance;
+  text-transform: uppercase;
 }
 .gp-intro-copy h1 span { display: block; color: #edc780; }
 .gp-hero-description, .gp-section-intro, .gp-enrol p {
@@ -32,7 +34,7 @@
   font-size: 1rem;
   line-height: 1.65;
 }
-.gp-intro-copy .gp-hero-description { max-width: 38ch; margin: 1.15rem 0 0; }
+.gp-intro-copy .gp-hero-description { max-width: 38ch; margin: 1.15rem auto 0; }
 .gp-included {
   display: grid;
   margin: 1.3rem 0 1.4rem;
@@ -44,7 +46,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  justify-content: space-between;
+  justify-content: center;
   gap: .15rem .7rem;
   padding: .55rem 0;
   border-bottom: 1px solid #edc78024;
@@ -84,6 +86,22 @@
 }
 .gp-struggle-list h3 { margin: 0 0 .45rem; font-size: 1.15rem; color: #f3d59f; }
 .gp-struggle-list p { margin: 0; color: #d5cfc5; font-size: 1rem; line-height: 1.6; }
+.gp-player-struggles { text-align: center; }
+.gp-player-struggles .gp-section-intro { margin-inline: auto; }
+@media (hover: hover) and (pointer: fine) {
+  .gp-player-struggles .gp-struggle-list li:hover {
+    border-color: #edc780a0;
+    background: #211a12;
+    box-shadow: 0 10px 26px #0006;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .gp-player-struggles .gp-struggle-list li {
+    transition: transform .2s ease, border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+  }
+  .gp-player-struggles .gp-struggle-list li:hover { transform: translateY(-4px); }
+}
+
 .gp-enrol { text-align: center; }
 .gp-enrol-inner { max-width: 46rem; }
 .gp-enrol h2 { margin: 0 0 1rem; }
