@@ -114,16 +114,27 @@
   list-style: none;
   text-align: left;
 }
-.gp-journey-steps li {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(.7rem, 2vw, 1.15rem);
-  padding: clamp(.85rem, 2vw, 1.15rem);
+.gp-journey-steps details {
   border: 1px solid #edc78033;
   border-radius: 10px;
   background: linear-gradient(110deg, #1b1711, #121212 60%);
 }
+.gp-journey-steps summary {
+  display: grid;
+  grid-template-columns: 2.3rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.55rem, 2vw, 1.15rem);
+  padding: clamp(.75rem, 2vw, 1.15rem);
+  border-radius: 9px;
+  cursor: pointer;
+  list-style: none;
+}
+.gp-journey-steps summary::-webkit-details-marker { display: none; }
+.gp-journey-steps summary:focus-visible { outline: 2px solid #edc780; outline-offset: 2px; }
+.gp-step-toggle { color: #edc780; font-size: .78rem; white-space: nowrap; }
+.gp-step-toggle span:last-child,
+.gp-journey-steps details[open] .gp-step-toggle span:first-child { display: none; }
+.gp-journey-steps details[open] .gp-step-toggle span:last-child { display: inline; }
 .gp-step-number {
   display: grid;
   place-items: center;
@@ -137,8 +148,14 @@
   font-weight: 800;
   font-variant-numeric: tabular-nums;
 }
-.gp-journey-steps h3 { margin: 0 0 .25rem; color: #f3d59f; font-size: 1rem; line-height: 1.45; }
-.gp-journey-steps p { margin: 0; color: #d5cfc5; font-size: .95rem; line-height: 1.55; }
+.gp-step-title { color: #f3d59f; font-size: 1rem; font-weight: 800; line-height: 1.45; text-transform: uppercase; }
+.gp-journey-steps p {
+  margin: 0;
+  padding: 0 clamp(.75rem, 2vw, 1.15rem) 1rem calc(2.3rem + clamp(.55rem, 2vw, 1.15rem) + clamp(.75rem, 2vw, 1.15rem));
+  color: #d5cfc5;
+  font-size: .95rem;
+  line-height: 1.55;
+}
 .gp-enrol-inner {
   max-width: 66rem;
   padding: clamp(1.4rem, 5vw, 3.75rem);
