@@ -1,0 +1,25 @@
+.psp-cookie-panel {
+  position: fixed;
+  z-index: 10000;
+  inset: auto 1rem 1rem auto;
+  box-sizing: border-box;
+  width: min(26rem, calc(100% - 2rem));
+  padding: 1rem;
+  border: 1px solid #b49a60;
+  border-radius: .5rem;
+  background: #151515;
+  color: #fff;
+  font: 1rem/1.45 system-ui, sans-serif;
+}
+.psp-cookie-panel p { margin: 0 0 .75rem; }
+.psp-cookie-panel a { color: #efd08b; text-decoration: underline; }
+.psp-cookie-panel div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.psp-cookie-panel button {
+  padding: .5rem .8rem;
+  border: 1px solid #efd08b;
+  border-radius: .25rem;
+  background: #242424;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
