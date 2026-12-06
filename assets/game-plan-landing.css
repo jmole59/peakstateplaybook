@@ -162,6 +162,8 @@
   .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
+  .fd-page .gp-intro-copy .gp-title { font-size: clamp(27px, 7.8vw, 38px); }
+  .gp-title span { white-space: normal; text-wrap: balance; }
   .gp-included { grid-template-columns: 1fr; }
 }
 @media (max-width: 490px) {
