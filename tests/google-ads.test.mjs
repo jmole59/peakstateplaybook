@@ -35,6 +35,7 @@ function visit({ saved, hostname = 'peakstateplaybook.com' } = {}) {
 test('the shared head is installed on every public page and excluded from private confirmations and errors', () => {
   for (const path of publicFiles.filter((file) => file.endsWith('.html'))) {
     const head = readFileSync(new URL('../' + path, import.meta.url), 'utf8').split('</head>')[0];
+    if (path === 'camps/purchase-measurement/index.html') assert.match(head, /data-purchase-measurement/);
     const copies = head.match(/\/assets\/google-ads\.js/g)?.length ?? 0;
     assert.equal(copies, ['camps/confirmation/index.html', '404.html'].includes(path) ? 0 : 1, path);
   }

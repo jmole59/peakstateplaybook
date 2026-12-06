@@ -11,6 +11,7 @@
     // A browser that blocks storage starts with advertising measurement disabled.
   }
   let loaded = false;
+  const measurementPage = document.currentScript?.hasAttribute('data-purchase-measurement') === true;
 
   function loadTag() {
     if (loaded) return;
@@ -28,6 +29,7 @@
     window.gtag('config', tagId, {
       allow_ad_personalization_signals: false,
       allow_enhanced_conversions: false,
+      ...(measurementPage ? { send_page_view: false, page_referrer: '' } : {}),
     });
 
     const script = document.createElement('script');
@@ -36,6 +38,14 @@
     document.head.append(script);
   }
 
+  if (measurementPage) {
+    window.pspLoadPurchaseTag = () => {
+      if (localStorage.getItem(preferenceKey) !== 'allow') return false;
+      loadTag();
+      return true;
+    };
+    return;
+  }
   if (preference === 'allow') loadTag();
 
   const panel = document.createElement('section');

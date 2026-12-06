@@ -18,3 +18,10 @@
     Referrer-Policy = "no-referrer"
     Cache-Control = "no-store"
     X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/camps/purchase-measurement/*"
+  [headers.values]
+    Referrer-Policy = "no-referrer"
+    Cache-Control = "no-store"
+    X-Robots-Tag = "noindex"
