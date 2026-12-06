@@ -4,30 +4,26 @@
 }
 .gp-intro-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   gap: clamp(1.5rem, 3vw, 2.5rem);
 }
 .gp-intro-copy { text-align: center; }
 .gp-intro-copy .gp-program-name {
   margin: 0 0 .95rem;
-  color: #edc780;
+  color: var(--gold);
   font-size: .82rem;
   font-weight: 800;
   letter-spacing: .16em;
   line-height: 1.4;
   text-transform: uppercase;
 }
-.gp-intro .gp-intro-copy h1 {
-  margin: 0;
-  color: #faf5eb;
-  font-size: min(4.35vw, 4.65rem);
-  font-weight: 900;
-  line-height: .99;
-  letter-spacing: -.055em;
+.gp-intro-copy .gp-title {
+  max-width: none;
+  margin: 0 auto;
   text-transform: uppercase;
 }
-.gp-intro-copy h1 span { display: block; white-space: nowrap; }
-.gp-intro-copy h1 span:last-child { color: #edc780; }
+.gp-title span { display: block; text-wrap: balance; }
 .gp-hero-description, .gp-section-intro, .gp-enrol p {
   color: #d5cfc5;
   font-size: 1rem;
