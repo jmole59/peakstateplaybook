@@ -20,14 +20,14 @@
 .gp-intro .gp-intro-copy h1 {
   margin: 0;
   color: #faf5eb;
-  font-size: clamp(2.35rem, 6vw, 5.65rem);
+  font-size: min(4.35vw, 4.65rem);
   font-weight: 900;
   line-height: .99;
   letter-spacing: -.055em;
-  text-wrap: balance;
   text-transform: uppercase;
 }
-.gp-intro-copy h1 span { display: block; color: #edc780; }
+.gp-intro-copy h1 span { display: block; white-space: nowrap; }
+.gp-intro-copy h1 span:last-child { color: #edc780; }
 .gp-hero-description, .gp-section-intro, .gp-enrol p {
   color: #d5cfc5;
   font-size: 1rem;
