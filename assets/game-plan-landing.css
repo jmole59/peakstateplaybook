@@ -210,8 +210,21 @@
 .gp-enquiry-fallback { margin-top: .8rem; color: #d5cfc5; font-size: .95rem; }
 @media (max-width: 680px) { .gp-outcomes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; } }
 
-.gp-testimonial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1.75rem auto 0; max-width: 58rem; text-align: left; }
-.gp-testimonial-grid figure { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; margin: 0; padding: clamp(1rem, 3vw, 1.7rem); background: #151311; border: 1px solid #d7aa5740; border-radius: 10px; }
+.gp-testimonial-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.75rem auto 0; max-width: 68rem; text-align: left; }
+.gp-testimonial-grid figure { display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; margin: 0; padding: clamp(1.1rem, 3vw, 1.75rem); background: linear-gradient(145deg, #211a12, #121110 70%); border: 1px solid #d7aa5740; border-radius: 10px; }
 .gp-testimonial-grid blockquote { margin: 0; color: #eee9e1; font-size: 1rem; line-height: 1.65; }
-.gp-testimonial-grid figcaption { color: #f3d59f; font-size: .9rem; font-weight: 700; }
+.gp-testimonial-grid figcaption { border-top: 1px solid #d7aa5740; padding-top: .85rem; color: #f3d59f; font-size: .9rem; font-weight: 700; }
 @media (max-width: 680px) { .gp-testimonial-grid { grid-template-columns: 1fr; } }
+
+.gp-founder { text-align: center; }
+.gp-founder h2 { margin-inline: auto; }
+.gp-founder .fd-video { width: min(100%, 920px); margin: 1.75rem auto 0; }
+.gp-founder-copy { max-width: 45rem; margin: 1.5rem auto 0; color: #d5cfc5; line-height: 1.7; }
+.gp-founder-copy p + p { margin-top: .9rem; }
+@media (hover: hover) and (pointer: fine) {
+  .gp-included li:hover { background: #211a12; border-color: #edc780a0; }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .gp-included li { transition: transform .2s ease, border-color .2s ease, background-color .2s ease; }
+  .gp-included li:hover { transform: translateY(-3px); }
+}
