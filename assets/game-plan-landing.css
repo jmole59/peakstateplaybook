@@ -186,3 +186,32 @@
 @media (max-width: 490px) {
   .gp-struggle-list { grid-template-columns: 1fr; }
 }
+
+#investment { scroll-margin-top: 7rem; }
+.gp-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: 1.35rem; }
+.gp-actions .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; text-align: center; }
+.gp-actions .gp-secondary { color: #f3d59f; background: #151311; border: 1px solid #d7aa5780; }
+.gp-actions .gp-secondary:hover, .gp-actions .gp-secondary:focus-visible { color: #fff; background: #272016; border-color: #d7aa57; }
+.gp-outcomes, .gp-enquiry { text-align: center; }
+.gp-outcomes h2, .gp-enquiry h2 { margin-inline: auto; text-wrap: balance; }
+.gp-outcomes .gp-section-intro, .gp-enquiry .gp-section-intro { margin-inline: auto; }
+.gp-outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+.gp-outcomes-grid li { padding: clamp(.8rem, 2.2vw, 1.5rem); background: #151311; border: 1px solid #d7aa5740; border-radius: 10px; }
+.gp-outcomes-grid h3 { margin: 0 0 .4rem; color: #f3d59f; font-size: 1rem; }
+.gp-outcomes-grid p { margin: 0; color: #d5cfc5; font-size: .95rem; line-height: 1.5; overflow-wrap: anywhere; }
+.gp-enquiry-fallback { margin-top: .8rem; color: #d5cfc5; font-size: .95rem; }
+@media (max-width: 680px) { .gp-outcomes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; } }
+
+.gp-testimonial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1.75rem auto 0; max-width: 58rem; text-align: left; }
+.gp-testimonial-grid figure { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; margin: 0; padding: clamp(1rem, 3vw, 1.7rem); background: #151311; border: 1px solid #d7aa5740; border-radius: 10px; }
+.gp-testimonial-grid blockquote { margin: 0; color: #eee9e1; font-size: 1rem; line-height: 1.65; }
+.gp-testimonial-grid figcaption { color: #f3d59f; font-size: .9rem; font-weight: 700; }
+@media (max-width: 680px) { .gp-testimonial-grid { grid-template-columns: 1fr; } }
