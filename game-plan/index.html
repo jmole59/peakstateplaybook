@@ -1889,7 +1889,7 @@ a {
  .fd-tool p{font-size:15px}
  .fd-page .fd-note{line-height:1.7}
 }
-</style><link rel="stylesheet" href="/assets/game-plan-landing.css?v=quote-carousel"></head>
+</style><link rel="stylesheet" href="/assets/game-plan-landing.css?v=quote-controls"></head>
 
 
 <body><header class="site-header"><div class="site-nav">
@@ -2071,7 +2071,14 @@ a {
         <figcaption>G.A.M.E. Plan Athlete</figcaption>
       </figure>
       </div>
-      <div class="gp-testimonial-dots" role="group" aria-label="Choose a testimonial" hidden></div>
+      <div class="gp-testimonial-controls" hidden>
+        <p>Swipe for more or use the arrows</p>
+        <div class="gp-testimonial-navigation">
+          <button type="button" class="gp-testimonial-arrow" aria-label="Previous testimonial" aria-controls="game-testimonial-track">‹</button>
+          <div class="gp-testimonial-dots" role="group" aria-label="Choose a testimonial"></div>
+          <button type="button" class="gp-testimonial-arrow" aria-label="Next testimonial" aria-controls="game-testimonial-track">›</button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -2215,22 +2222,34 @@ a {
 </div></div></div></footer><script src="/assets/chrome.js"></script><script>
 (() => {
   const track = document.querySelector('.gp-testimonial-track');
-  const controls = document.querySelector('.gp-testimonial-dots');
+  const controls = document.querySelector('.gp-testimonial-controls');
+  const dots = controls.querySelector('.gp-testimonial-dots');
+  const [previous, next] = controls.querySelectorAll('.gp-testimonial-arrow');
+  function currentIndex() {
+    return Math.round(track.scrollLeft / track.clientWidth);
+  }
+  function show(index) {
+    track.scrollTo({
+      left: index * track.clientWidth,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    });
+  }
+  previous.addEventListener('click', () => show(currentIndex() - 1));
+  next.addEventListener('click', () => show(currentIndex() + 1));
   const slides = [...track.children];
   const buttons = slides.map((slide, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.setAttribute('aria-label', 'Show testimonial ' + (index + 1) + ' of ' + slides.length);
     button.setAttribute('aria-controls', track.id);
-    button.addEventListener('click', () => track.scrollTo({
-      left: index * track.clientWidth,
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
-    }));
-    controls.append(button);
+    button.addEventListener('click', () => show(index));
+    dots.append(button);
     return button;
   });
   function reflectPosition() {
-    const active = Math.round(track.scrollLeft / track.clientWidth);
+    const active = currentIndex();
+    previous.disabled = active <= 0;
+    next.disabled = active >= slides.length - 1;
     buttons.forEach((button, index) => {
       if (index === active) button.setAttribute('aria-current', 'true');
       else button.removeAttribute('aria-current');

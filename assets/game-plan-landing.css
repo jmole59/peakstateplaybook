@@ -239,8 +239,16 @@
 }
 .gp-testimonial-track blockquote { margin: 0; color: #eee9e1; font-size: clamp(1.05rem, 2vw, 1.3rem); line-height: 1.6; }
 .gp-testimonial-track figcaption { color: #f3d59f; font-size: .9rem; font-weight: 700; }
-.gp-testimonial-dots { display: flex; justify-content: center; padding-bottom: .55rem; }
+.gp-testimonial-controls { padding: 0 .5rem .8rem; }
+.gp-testimonial-controls p { margin: 0 0 .35rem; color: #d5cfc5; font-size: .85rem; }
+.gp-testimonial-navigation, .gp-testimonial-dots { display: flex; justify-content: center; align-items: center; }
+.gp-testimonial-navigation { gap: .2rem; }
+.gp-testimonial-arrow { width: 44px; height: 44px; flex-shrink: 0; border: 1px solid #d7aa5780; border-radius: 50%; background: #211910; color: #f3d59f; font: 1.8rem/1 system-ui; cursor: pointer; }
+.gp-testimonial-arrow:hover:not(:disabled) { border-color: #f3d59f; }
+.gp-testimonial-arrow:disabled { opacity: .4; cursor: default; }
+.gp-testimonial-arrow:focus-visible { outline: 2px solid #edc780; outline-offset: 2px; }
 .gp-testimonial-dots button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
+@media (max-width: 340px) { .gp-testimonial-dots button { width: 36px; } }
 .gp-testimonial-dots button::before { content: ''; width: 9px; height: 9px; border: 1px solid #d7aa57; border-radius: 50%; }
 .gp-testimonial-dots button[aria-current]::before { background: #edc780; }
 .gp-testimonial-dots button:focus-visible, .gp-testimonial-track:focus-visible { outline: 2px solid #edc780; outline-offset: 2px; }
