@@ -21,3 +21,8 @@ The existing Circle paywall was separately updated in place, including the guara
 Use the existing GitHub-to-Netlify workflow; verify the actual deployment and live pages separately from the commit. Revert only these copy changes if needed, preserving concurrent website work. Never reduce a guarantee already promised or alter historical customer evidence during rollback. An older offer advertised again gives that promise to its buyers. Application platform development and operational Hub deployment are separate systems and are not activated by this website release.
 
 No migrations, dependencies, hosting configuration, camp/Film Room/Juniors policies, ad tracking or consent changes.
+
+
+## Public-copy cleanup — 11 December 2026
+
+Owner approved removing public rollout dates, cutoff times, earlier-buyer and historical-update notes. Current sales guarantee/FAQ and terms now use timeless 14-day wording. Circle checkout and the synchronised existing Stripe product description were updated in place and independently read back. All refund/workbook/first-payment/access/ACL conditions, prices and styles remain. Original customer promises are preserved privately; do not restore the earlier dated policy notes into public copy. Code checkpoint d1d1699eb8a787e143ff325b3b73bf37a8f7ec43; static build (79 files), exact source hash checks and focused policy checks passed. No runtime/payment/auth/booking/email changes or new tests needed for this copy-only cleanup. The earlier release section is historical evidence.
