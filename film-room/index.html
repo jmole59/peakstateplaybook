@@ -199,7 +199,36 @@
 @keyframes fr-intake-sheen{0%,30%{background-position:130% 0}80%,100%{background-position:-110% 0}}
 @media(max-width:600px){.fr-intake-strip{padding:23px 20px;gap:15px;flex-wrap:wrap}.fr-intake-beacon{margin:0 5px}.fr-intake-copy{flex:1}.fr-intake-kicker{font-size:9px;letter-spacing:1.8px}.fr-intake-copy h3{font-size:22px}.fr-intake-copy p{font-size:12px}.fr-intake-prompt{margin:2px 0 0 35px;padding:9px 14px;font-size:10px;gap:12px}}
 @media(prefers-reduced-motion:reduce){.fr-intake-strip:before,.fr-intake-beacon:before,.fr-intake-beacon:after{animation:none}.fr-intake-beacon:after{display:none}}
-</style><style>@media (min-width:1001px){.fr-package-grid .fr-season-card{grid-column:span 3}}</style></head><body><header class="site-header"><div class="site-nav">
+</style><style>
+.fr-package-grid .fr-season-card {
+  padding: 20px 24px;
+  border-color: #d7aa5755;
+  background: linear-gradient(145deg, #1c1811, #111 65%);
+}
+.fr-season-card .fr-package-top { min-height: 16px; }
+.fr-season-card h3 { min-height: 0; margin: 8px 0; font-size: 21px; }
+.fr-season-card .fr-package-price { font-size: 40px; }
+.fr-season-card .fr-package-saving { margin: 4px 0 9px; }
+.fr-season-card .fr-package-meta { border: 0; padding: 0; }
+.fr-season-card .fr-package-fit { min-height: 0; margin: 6px 0 12px; font-size: 13px; }
+.fr-season-card .fr-package-details { margin-top: 10px; padding-top: 9px; }
+
+@media (min-width: 1001px) {
+  .fr-package-grid .fr-season-card {
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 16px;
+  }
+  .fr-season-card .fr-package-top,
+  .fr-season-card .fr-package-fit,
+  .fr-season-card > .button,
+  .fr-season-card .fr-package-details { grid-column: 1 / -1; }
+  .fr-season-card h3, .fr-season-card .fr-package-price { grid-row: 2; align-self: center; }
+  .fr-season-card .fr-package-meta, .fr-season-card .fr-package-saving { grid-row: 3; align-self: center; }
+  .fr-season-card .fr-package-price, .fr-season-card .fr-package-saving { grid-column: 2; text-align: right; }
+}
+</style></head><body><header class="site-header"><div class="site-nav">
 <a class="site-logo" href="/" aria-label="Peak State Playbook home"><img src="/assets/gold-p-icon.svg" alt="Peak State Playbook"></a>
 <nav class="site-links">
 <a href="/">Home</a><a href="/about-us/">About</a>
