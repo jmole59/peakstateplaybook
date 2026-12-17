@@ -15,6 +15,13 @@ export function spotLabel(count){
 }
 
 export function showAvailability(root,data){
+ root.querySelectorAll('[data-camp-date]').forEach(el=>{
+  const key=`${el.dataset.campGroup}:${el.dataset.campDate}`;
+  const count=data?.ok&&data.checkoutEnabled?data.remaining?.[key]:null;
+  const valid=Number.isInteger(count)&&count>=0&&count<=CAMP_CAPACITY;
+  el.textContent=data?.ok&&!data.checkoutEnabled?'Opening soon':!valid?'Check at booking':count===0?'Sold out':spotLabel(count);
+  el.dataset.availabilityState=valid&&count===0?'sold-out':valid&&count<=3?'low':'available';
+ });
  root.querySelectorAll('[data-camp-availability]').forEach(el=>{
   const count=data?.ok&&data.checkoutEnabled?spotsFor(el.dataset.campAvailability,el.dataset.campGroup,data.remaining):null;
   el.textContent=data?.ok&&!data.checkoutEnabled?'Bookings opening soon':el.dataset.campAvailability==='summer'&&count===0?'Summer Pass sold out':spotLabel(count);
