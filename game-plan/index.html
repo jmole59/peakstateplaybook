@@ -2074,6 +2074,39 @@ a {
   .gp-enquiry .gp-enquiry-fallback { margin: .5rem 0 0; }
   .gp-enquiry .gp-enquiry-fallback a { text-decoration: underline; text-underline-offset: .19em; }
 </style>
+<style>
+  .fd-page .gp-intro-copy h1.gp-title {
+    font-size: min(6.45vw, 82px);
+    font-size: min(7.2cqw, 82px);
+  }
+  .fd-page section h2 {
+    font-family: inherit;
+    font-size: clamp(20px, 6.2vw, 38px);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -.035em;
+    color: #f6f4ee;
+    margin-block: 0;
+  }
+  .fd-page section h2 .gold { color: var(--gold, #d7aa57); }
+  .fd-page .gp-feature-section h2 {
+    font-size: clamp(20px, 5.9vw, 38px);
+    margin: 0 auto .9rem;
+  }
+  .fd-page .gp-player-struggles #game-struggles-title {
+    font-size: clamp(20px, 6.2vw, 38px);
+  }
+  @media (min-width: 801px) {
+    .fd-page section h2,
+    .fd-page .gp-feature-section h2,
+    .fd-page .gp-player-struggles #game-struggles-title {
+      font-size: clamp(34px, 4vw, 56px);
+      line-height: 1.07;
+    }
+    .fd-page :is(#game-struggles-title, #game-journey-title) { max-width: 100%; }
+    .gp-founder .fd-video { max-width: 960px; margin-inline: auto; }
+  }
+</style>
 <main class="fd-page">
 <section class="gp-intro" aria-labelledby="game-plan-title">
   <div class="fd-wrap gp-intro-grid">
