@@ -2024,6 +2024,47 @@ a {
     .gp-intro .gp-actions { gap: .55rem; }
     .gp-intro .gp-actions .button { width: min(100%, 24rem); }
   }
+  .gp-mobile-break { display: none; }
+  .gp-feature-section { margin-inline: auto; padding: 0 0 1.75rem; }
+  @media (max-width: 800px) {
+    .fd-page .gp-intro,
+    .fd-page .gp-feature-section,
+    .fd-page .gp-player-struggles {
+      display: grid;
+      align-content: center;
+      min-height: 100svh;
+    }
+    .fd-page .gp-feature-section {
+      width: 100%;
+      padding: clamp(1.4rem, 5vw, 2.25rem) 6%;
+      border-block: 1px solid #d7aa5738;
+      background: #13110e;
+    }
+    .fd-page .gp-feature-section h2 {
+      margin: 0 auto clamp(1rem, 4svh, 2rem);
+      font-size: clamp(1.2rem, 5.65vw, 2.65rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .gp-feature-section h2 span { display: block; }
+    .gp-feature-section .gp-included {
+      grid-template-columns: 1fr;
+      gap: clamp(.55rem, 1.4svh, .9rem);
+      max-width: 34rem;
+      margin-inline: auto;
+    }
+    .gp-feature-section .gp-included li { padding: clamp(.7rem, 1.8svh, 1rem); }
+    .fd-page .gp-player-struggles { padding-block: clamp(1rem, 3svh, 1.75rem); }
+    .gp-player-struggles #game-struggles-title { font-size: clamp(1.55rem, 6.6vw, 2.5rem); }
+    .gp-player-struggles .gp-section-intro { font-size: .875rem; line-height: 1.4; margin-top: .5rem; }
+    .gp-player-struggles .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin-top: .85rem; }
+    .gp-player-struggles .gp-struggle-list li { padding: .5rem .35rem; }
+    .gp-player-struggles .gp-struggle-list h3 { font-size: clamp(.68rem, 3vw, 1rem); line-height: 1.13; min-height: 2.26em; display: block; align-content: center; margin: 0 0 .22rem; }
+    .gp-player-struggles .gp-struggle-list p { font-size: clamp(.75rem, 3.15vw, .95rem); line-height: 1.28; }
+    .gp-player-struggles .gp-struggle-list li:last-child { grid-column: 1 / -1; }
+    .gp-player-struggles .gp-struggle-list li:last-child h3 { min-height: 0; }
+    .gp-mobile-break { display: initial; }
+  }
 </style>
 <main class="fd-page">
 <section class="gp-intro" aria-labelledby="game-plan-title">
@@ -2041,8 +2082,10 @@ a {
       <p class="gp-hero-guarantee"><svg aria-hidden="true" width="20" height="22" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 5-3.5 9.2-9 12-5.5-2.8-9-7-9-12V6z"/><path d="m8 13 2.7 2.7L16 10"/></svg>14-day money-back guarantee</p>
     </div>
     <img class="gp-showcase" src="/assets/game-plan-course-showcase.webp" width="1672" height="941" fetchpriority="high" alt="The G.A.M.E. Plan spiral workbook beside a laptop showing the online video program">
-    <section class="gp-feature-section" aria-labelledby="gp-feature-title">
-      <h2 id="gp-feature-title">EVERYTHING YOU NEED TO TRAIN YOUR MENTAL GAME</h2>
+  </div>
+</section>
+<section class="gp-feature-section" aria-labelledby="gp-feature-title">
+      <h2 id="gp-feature-title">EVERYTHING YOU NEED TO <span class="gold">TRAIN YOUR MENTAL GAME.</span></h2>
       <ul class="gp-included" role="list">
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h4v3H3zM10 12h4v9h-4zM17 4h4v17h-4z"/></svg><div><strong>4 LEVELS OF MENTAL PERFORMANCE</strong><span>Guided video lessons and practical exercises.</span></div></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg><div><strong>YOUR PERSONAL PLAYBOOK</strong><span>Physical and digital workbooks to apply what you learn.</span></div></li>
@@ -2050,22 +2093,20 @@ a {
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6 20v-2a6 6 0 0 1 12 0v2M5 9a2 2 0 0 0 0 4m14-4a2 2 0 0 1 0 4M2 19v-1a4 4 0 0 1 2-3m18 4v-1a4 4 0 0 0-2-3"/></svg><div><strong>PRIVATE ATHLETE COMMUNITY</strong><span>Connect, share experiences and develop alongside other athletes.</span></div></li>
       </ul>
     </section>
-  </div>
-</section>
 <section class="fd-section gp-struggles gp-player-struggles" aria-labelledby="game-struggles-title">
   <div class="fd-wrap">
     <h2 id="game-struggles-title">When the mental side <span class="gold">gets in the way</span></h2>
-    <p class="gp-section-intro">You see it when a player hesitates on an open shot, goes quiet after a turnover or spends the whole ride home replaying one mistake.</p>
+    <p class="gp-section-intro">The skills are there, but the mental side is holding the performance back.</p>
     <ul class="gp-struggle-list" role="list">
-      <li><h3>Lacking Confidence</h3><p>You're wide open, but instead of taking the shot you've made hundreds of times at training, you pass it up.</p></li>
-      <li><h3>Overthinking</h3><p>You catch the ball and start thinking about every possible decision. By the time you decide what to do, the opportunity is gone.</p></li>
-      <li><h3>Fear of Mistakes</h3><p>You miss a shot or turn the ball over, and suddenly you're playing it safe because you don't want to mess up again.</p></li>
-      <li><h3>Judgement &amp; Comparison</h3><p>You're more worried about what your coach, teammates or people watching might think than actually playing your game.</p></li>
-      <li><h3>Fear of Failure</h3><p>You know what you're capable of, but when the pressure builds, you hold back because you're scared of getting it wrong.</p></li>
-      <li><h3>Dwelling on Bad Plays</h3><p>One bad possession turns into three because you're still thinking about what happened instead of focusing on what's next.</p></li>
-      <li><h3>Letting Frustration Take Over</h3><p>You don't get the foul call, and while you're still complaining to the ref, your player is already scoring at the other end.</p></li>
-      <li><h3>Freezing Under Pressure</h3><p>It's a close game, you're at the free-throw line, and all you can think about is what happens if you miss.</p></li>
-      <li><h3>Fear of Getting Subbed</h3><p>Coach takes you off after a mistake, and instead of listening or staying engaged, you're sitting there wondering if you'll get another chance.</p></li>
+      <li><h3>Lacking Confidence</h3><p>Passing up shots you know you can make.</p></li>
+      <li><h3>Overthinking</h3><p>Second-guessing decisions instead of trusting your instincts.</p></li>
+      <li><h3>Fear of<br class="gp-mobile-break"> Mistakes</h3><p>Playing safe because you're afraid of making mistakes.</p></li>
+      <li><h3>Fear of<br class="gp-mobile-break"> Getting Subbed</h3><p>Holding back because you're afraid of being benched.</p></li>
+      <li><h3>Dwelling on<br class="gp-mobile-break"> Bad Plays</h3><p>Carrying one mistake into the next possession.</p></li>
+      <li><h3>Freezing Under<br class="gp-mobile-break"> Pressure</h3><p>Holding back when the game matters most.</p></li>
+      <li><h3>Judgement &amp;<br class="gp-mobile-break"> Comparison</h3><p>Worrying too much about what others think.</p></li>
+      <li><h3>Letting Frustration<br class="gp-mobile-break"> Take Over</h3><p>Allowing your emotions to control how you play.</p></li>
+      <li><h3>Fear of Failure</h3><p>Being more afraid of failing than excited to succeed.</p></li>
     </ul>
   </div>
 </section>
