@@ -2011,16 +2011,22 @@ a {
     .gp-feature-section .gp-included li { padding: .55rem .65rem; }
     .gp-feature-section svg { width: 20px; height: 20px; }
   }
+  .gp-outcome-list { display: grid; gap: 1.15rem; width: fit-content; max-width: 100%; margin: 1.6rem auto 0; padding: 0; list-style: none; text-align: left; }
+  .gp-outcome-list li { display: grid; grid-template-columns: 26px minmax(0,1fr); align-items: start; gap: .75rem; }
+  .gp-outcome-list svg { color: var(--gold, #d7aa57); }
+  .fd-page .gp-outcome-list h3 { color: #fff; font-size: 1rem; line-height: 1.4; }
+  .gp-outcome-list p { color: #d5cfc5; margin: .15rem 0 0; line-height: 1.45; }
   .gp-pathways { text-align: center; }
   .gp-pathways h2 { margin-inline: auto; }
-  .gp-pathways p { color: #d5cfc5; line-height: 1.6; }
-  .gp-pathway-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 54rem; margin: 1.25rem auto; text-align: left; }
-  .gp-pathway-grid article { display: flex; flex-direction: column; padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid #d7aa5755; border-radius: 12px; background: #151311; }
-  .gp-pathway-grid h3 { color: #f3d59f; font-size: 1.3rem; }
-  .gp-pathway-grid ul { padding-left: 1.2rem; margin: 0 0 1rem; line-height: 1.65; }
-  .gp-pathway-grid article p:last-child { margin: auto 0 0; }
+  .gp-pathways p { color: #d5cfc5; line-height: 1.5; }
+  .gp-pathway-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(.5rem, 2vw, 1rem); max-width: 38rem; margin: 1.15rem auto; }
+  .gp-pathway-grid article { min-width: 0; padding: clamp(.65rem, 3vw, 1.6rem); border: 1px solid #d7aa5755; border-radius: 12px; background: #151311; }
+  .fd-page .gp-pathway-grid h3 { display: grid; gap: .2rem; color: #fff; font-size: 1rem; letter-spacing: .08em; }
+  .gp-pathway-grid h3 span { color: var(--gold, #d7aa57); font-size: clamp(3.25rem, 9vw, 5rem); line-height: .95; }
+  .gp-pathway-grid p { margin: .3rem 0 0; font-size: clamp(.8rem, 3.2vw, .96rem); }
+  .gp-pathway-grid h3 + p { margin-top: .65rem; color: #fff; }
+  .gp-pathways .gp-pathway-note { color: var(--gold, #d7aa57); font-weight: 700; }
   @media (max-width: 600px) {
-    .gp-pathway-grid { grid-template-columns: 1fr; }
     .gp-intro .gp-actions { gap: .55rem; }
     .gp-intro .gp-actions .button { width: min(100%, 24rem); }
   }
@@ -2118,15 +2124,14 @@ a {
 </section>
 <section class="fd-section gp-outcomes" aria-labelledby="game-outcomes-title">
   <div class="fd-wrap">
-    <h2 id="game-outcomes-title">Develop the player <span class="gold">behind the performance</span></h2>
-    <p class="gp-section-intro">What the G.A.M.E. Plan teaches athletes to work towards.</p>
-    <ul class="gp-outcomes-grid" role="list">
-      <li><h3>Confidence</h3><p>Trust your ability without relying on the scoreboard.</p></li>
-      <li><h3>Composure</h3><p>Stay in control when games become frustrating.</p></li>
-      <li><h3>Resilience</h3><p>Respond to mistakes without carrying them into the next play.</p></li>
-      <li><h3>Preparation</h3><p>Enter games mentally prepared rather than hoping to feel confident.</p></li>
-      <li><h3>Freedom</h3><p>Make decisions without constantly second-guessing yourself.</p></li>
-      <li><h3>Standards</h3><p>Show up with consistent habits, discipline and purpose.</p></li>
+    <h2 id="game-outcomes-title">Develop the player<br><span class="gold">behind the performance.</span></h2>
+    <ul class="gp-outcome-list" role="list">
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Confidence</h3><p>Trust your ability, regardless of the scoreboard.</p></div></li>
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Composure</h3><p>Stay in control when games become frustrating.</p></div></li>
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Resilience</h3><p>Reset after mistakes and focus on the next play.</p></div></li>
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Preparation</h3><p>Step onto the court mentally ready to compete.</p></div></li>
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Freedom</h3><p>Trust your decisions and play without hesitation.</p></div></li>
+      <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Standards</h3><p>Develop consistent habits, discipline and purpose.</p></div></li>
     </ul>
   </div>
 </section>
@@ -2167,22 +2172,22 @@ a {
 <section class="fd-section gp-pathways" aria-labelledby="gp-pathways-title">
   <div class="fd-wrap">
     <h2 id="gp-pathways-title">Your game. <span class="gold">Your pace.</span></h2>
-    <p>Choose the pathway that works best for your basketball schedule.</p>
+    <p>A self-paced program designed to fit around school, training and competition.</p>
     <div class="gp-pathway-grid">
       <article>
-        <h3>2-week pathway</h3>
-        <p>Approximately 3–4 hours per week.</p>
-        <ul><li><strong>Week 1:</strong> Identity &amp; State</li><li><strong>Week 2:</strong> Response &amp; Standards</li></ul>
-        <p>Ideal for school holidays and off-season development.</p>
+        <h3><span>2</span> Weeks</h3>
+        <p><strong>Accelerated pace</strong></p>
+        <p>3–4 hours per week</p>
+        <p>2 levels per week</p>
       </article>
       <article>
-        <h3>4-week pathway</h3>
-        <p>Approximately 1.5–2 hours per week.</p>
-        <ul><li><strong>Week 1:</strong> Identity</li><li><strong>Week 2:</strong> State</li><li><strong>Week 3:</strong> Response</li><li><strong>Week 4:</strong> Standards</li></ul>
-        <p>Ideal for balancing school, training and competition.</p>
+        <h3><span>4</span> Weeks</h3>
+        <p><strong>Steady pace</strong></p>
+        <p>1.5–2 hours per week</p>
+        <p>1 level per week</p>
       </article>
     </div>
-    <p>Both pathways cover the same complete program. Athletes can progress at their own pace.</p>
+    <p class="gp-pathway-note">Same program. Same content. Your choice of pace.</p>
   </div>
 </section>
 <section class="fd-section gp-journey" id="how-game-works" aria-labelledby="game-journey-title">
