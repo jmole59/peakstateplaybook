@@ -2107,6 +2107,29 @@ a {
     .gp-founder .fd-video { max-width: 960px; margin-inline: auto; }
   }
 </style>
+<style>
+  @media (min-width: 801px) and (max-width: 1023px) {
+    .gp-player-struggles .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .gp-player-struggles > .fd-wrap { width: min(1440px, 94%); }
+    .gp-player-struggles .gp-struggle-list {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-auto-rows: 1fr;
+      gap: clamp(.65rem, 1vw, 1rem);
+    }
+    .gp-player-struggles .gp-struggle-list li { padding: clamp(.8rem, 1.25vw, 1.25rem); }
+    .gp-player-struggles .gp-struggle-list h3 {
+      font-size: clamp(.95rem, 1.2vw, 1.15rem);
+      line-height: 1.2;
+      min-height: 2.4em;
+      align-content: center;
+    }
+  }
+  @media (min-width: 1024px) and (max-width: 1150px) {
+    .gp-player-struggles .gp-struggle-list h3 { min-height: 3.6em; }
+  }
+</style>
 <main class="fd-page">
 <section class="gp-intro" aria-labelledby="game-plan-title">
   <div class="fd-wrap gp-intro-grid">
