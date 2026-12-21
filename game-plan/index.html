@@ -1998,7 +1998,19 @@ a {
   .gp-intro .gp-actions { margin-top: .9rem; }
   .gp-hero-price { color: #fff; font-weight: 750; margin: .8rem 0 .28rem; }
   .gp-hero-guarantee { display: flex; justify-content: center; align-items: center; gap: .45rem; margin: 0; color: #ecd09e; }
-  .gp-portrait { width: min(100%, 560px); }
+  .gp-hero-guarantee svg { color: var(--gold, #d7aa57); flex: none; }
+  .gp-feature-section { width: min(100%, 1040px); }
+  .fd-page .gp-feature-section h2 { max-width: none; margin: 0 0 .7rem; font-size: clamp(1.1rem, 2.3vw, 1.65rem); text-align: center; }
+  .gp-feature-section .gp-included { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+  .gp-feature-section .gp-included li { display: flex; align-items: flex-start; gap: .55rem; padding: .72rem; text-align: left; }
+  .gp-feature-section svg { color: var(--gold, #d7aa57); flex: none; }
+  .gp-feature-section strong, .gp-feature-section li span { display: block; line-height: 1.35; }
+  .gp-feature-section strong { font-size: .9rem; margin-bottom: .12rem; }
+  @media (max-width: 560px) {
+    .gp-feature-section .gp-included { grid-template-columns: 1fr; }
+    .gp-feature-section .gp-included li { padding: .55rem .65rem; }
+    .gp-feature-section svg { width: 20px; height: 20px; }
+  }
   .gp-pathways { text-align: center; }
   .gp-pathways h2 { margin-inline: auto; }
   .gp-pathways p { color: #d5cfc5; line-height: 1.6; }
@@ -2029,12 +2041,15 @@ a {
       <p class="gp-hero-guarantee"><svg aria-hidden="true" width="20" height="22" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 5-3.5 9.2-9 12-5.5-2.8-9-7-9-12V6z"/><path d="m8 13 2.7 2.7L16 10"/></svg>14-day money-back guarantee</p>
     </div>
     <img class="gp-showcase" src="/assets/game-plan-course-showcase.webp" width="1672" height="941" fetchpriority="high" alt="The G.A.M.E. Plan spiral workbook beside a laptop showing the online video program">
-    <img class="gp-showcase gp-portrait" src="/assets/about-hero.webp" alt="Jarrod Molnar preparing with a basketball" loading="lazy" decoding="async">
-    <ul class="gp-included" aria-label="What’s included">
-      <li><strong>Interactive guided video lessons</strong><span>Watch, reflect and apply</span></li>
-      <li><strong>Physical + digital workbook</strong><span>Printed copy delivered to you</span></li>
-      <li><strong>Peak State Vault + community</strong><span>Resources and member support</span></li>
-    </ul>
+    <section class="gp-feature-section" aria-labelledby="gp-feature-title">
+      <h2 id="gp-feature-title">EVERYTHING YOU NEED TO TRAIN YOUR MENTAL GAME</h2>
+      <ul class="gp-included" role="list">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h4v3H3zM10 12h4v9h-4zM17 4h4v17h-4z"/></svg><div><strong>4 LEVELS OF MENTAL PERFORMANCE</strong><span>Guided video lessons and practical exercises.</span></div></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg><div><strong>YOUR PERSONAL PLAYBOOK</strong><span>Physical and digital workbooks to apply what you learn.</span></div></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM7 20v2m10-2v2m-2-10a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-3 0h5"/></svg><div><strong>THE PEAK STATE VAULT</strong><span>Game-day tools, guided audios and mental performance resources.</span></div></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6 20v-2a6 6 0 0 1 12 0v2M5 9a2 2 0 0 0 0 4m14-4a2 2 0 0 1 0 4M2 19v-1a4 4 0 0 1 2-3m18 4v-1a4 4 0 0 0-2-3"/></svg><div><strong>PRIVATE ATHLETE COMMUNITY</strong><span>Connect, share experiences and develop alongside other athletes.</span></div></li>
+      </ul>
+    </section>
   </div>
 </section>
 <section class="fd-section gp-struggles gp-player-struggles" aria-labelledby="game-struggles-title">
