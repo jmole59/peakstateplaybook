@@ -2025,42 +2025,38 @@ a {
     .gp-intro .gp-actions .button { width: min(100%, 24rem); }
   }
   .gp-mobile-break { display: none; }
-  .gp-feature-section { margin-inline: auto; padding: 0 0 1.75rem; }
+  .fd-page .gp-feature-section {
+    width: 100%;
+    padding: clamp(1.4rem, 3vw, 2.25rem) 6%;
+    border-top: 1px solid #d7aa5738;
+    background: #13110e;
+  }
+  .fd-page .gp-feature-section h2 {
+    margin: 0 auto .9rem;
+    font-size: clamp(1.2rem, 5.65vw, 2.65rem);
+    line-height: 1.12;
+    letter-spacing: -.035em;
+  }
+  .gp-feature-section h2 span { display: block; }
+  .gp-feature-section .gp-included { margin-inline: auto; grid-auto-rows: 1fr; }
+  .gp-feature-section .gp-included li { padding: .8rem; }
+  .gp-feature-section strong { margin-bottom: .25rem; }
+  .fd-page .gp-player-struggles { border-top: 1px solid #d7aa5738; }
   @media (max-width: 800px) {
-    .fd-page .gp-intro,
-    .fd-page .gp-feature-section,
-    .fd-page .gp-player-struggles {
-      display: grid;
-      align-content: center;
-      min-height: 100svh;
-    }
-    .fd-page .gp-feature-section {
-      width: 100%;
-      padding: clamp(1.4rem, 5vw, 2.25rem) 6%;
-      border-block: 1px solid #d7aa5738;
-      background: #13110e;
-    }
-    .fd-page .gp-feature-section h2 {
-      margin: 0 auto clamp(1rem, 4svh, 2rem);
-      font-size: clamp(1.2rem, 5.65vw, 2.65rem);
-      line-height: 1.12;
-      letter-spacing: -.035em;
-    }
-    .gp-feature-section h2 span { display: block; }
-    .gp-feature-section .gp-included {
-      grid-template-columns: 1fr;
-      gap: clamp(.55rem, 1.4svh, .9rem);
-      max-width: 34rem;
-      margin-inline: auto;
-    }
-    .gp-feature-section .gp-included li { padding: clamp(.7rem, 1.8svh, 1rem); }
-    .fd-page .gp-player-struggles { padding-block: clamp(1rem, 3svh, 1.75rem); }
+    .fd-page .gp-player-struggles { padding-block: 1.5rem; }
+    .gp-feature-section .gp-included { grid-template-columns: 1fr; max-width: 34rem; }
     .gp-player-struggles #game-struggles-title { font-size: clamp(1.55rem, 6.6vw, 2.5rem); }
-    .gp-player-struggles .gp-section-intro { font-size: .875rem; line-height: 1.4; margin-top: .5rem; }
-    .gp-player-struggles .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; margin-top: .85rem; }
-    .gp-player-struggles .gp-struggle-list li { padding: .5rem .35rem; }
-    .gp-player-struggles .gp-struggle-list h3 { font-size: clamp(.68rem, 3vw, 1rem); line-height: 1.13; min-height: 2.26em; display: block; align-content: center; margin: 0 0 .22rem; }
-    .gp-player-struggles .gp-struggle-list p { font-size: clamp(.75rem, 3.15vw, .95rem); line-height: 1.28; }
+    .gp-player-struggles .gp-section-intro { font-size: .9rem; line-height: 1.45; margin-top: .55rem; }
+    .gp-player-struggles .gp-struggle-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-top: .9rem; }
+    .gp-player-struggles .gp-struggle-list li { padding: .65rem .5rem; }
+    .gp-player-struggles .gp-struggle-list h3 {
+      font-size: clamp(.7rem, 3vw, 1rem);
+      line-height: 1.2;
+      min-height: 2.4em;
+      align-content: center;
+      margin: 0 0 .32rem;
+    }
+    .gp-player-struggles .gp-struggle-list p { font-size: clamp(.8rem, 3.3vw, .95rem); line-height: 1.35; }
     .gp-player-struggles .gp-struggle-list li:last-child { grid-column: 1 / -1; }
     .gp-player-struggles .gp-struggle-list li:last-child h3 { min-height: 0; }
     .gp-mobile-break { display: initial; }
@@ -2099,7 +2095,7 @@ a {
     <p class="gp-section-intro">The skills are there, but the mental side is holding the performance back.</p>
     <ul class="gp-struggle-list" role="list">
       <li><h3>Lacking Confidence</h3><p>Passing up shots you know you can make.</p></li>
-      <li><h3>Overthinking</h3><p>Second-guessing decisions instead of trusting your instincts.</p></li>
+      <li><h3>Overthinking</h3><p>Second-guessing decisions instead of playing freely.</p></li>
       <li><h3>Fear of<br class="gp-mobile-break"> Mistakes</h3><p>Playing safe because you're afraid of making mistakes.</p></li>
       <li><h3>Fear of<br class="gp-mobile-break"> Getting Subbed</h3><p>Holding back because you're afraid of being benched.</p></li>
       <li><h3>Dwelling on<br class="gp-mobile-break"> Bad Plays</h3><p>Carrying one mistake into the next possession.</p></li>
