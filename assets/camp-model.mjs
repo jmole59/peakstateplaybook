@@ -19,4 +19,8 @@ export function quote(input){
 }
 export function availabilityFor(camp,group,remaining,quantity=1){const days=Object.fromEntries(camp.dates.map(d=>[d,remaining[`${group}:${d}`]??null]));return {days,full:Object.values(days).every(n=>Number.isInteger(n)&&n>=quantity),known:Object.values(days).every(n=>Number.isInteger(n))};}
 
-export function sessionTime(camp,group){return CAMPS.find(c=>c.id===(typeof camp==='string'?camp:camp.id))?.times?.[group]||'To be confirmed';}
+const historicalSessionTimes={christmas:{'u12-u14':'12:30–2:30 PM','u16-u18':'3:00–5:00 PM'}};
+export function sessionTime(camp,group){
+ const id=typeof camp==='string'?camp:camp.id;
+ return CAMPS.find(c=>c.id===id)?.times?.[group]||historicalSessionTimes[id]?.[group]||'To be confirmed';
+}
