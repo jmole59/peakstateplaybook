@@ -8,7 +8,7 @@
 
 <meta
   name="description"
-  content="The G.A.M.E. Plan is a basketball mental performance system designed to help players build confidence, handle pressure and trust their game."
+  content="The G.A.M.E. Plan is a basketball mental performance system designed to help players build confidence, handle pressure and trust their game. Includes three private online coaching sessions with Coach Jmole."
 >
 
 <style>
@@ -2141,6 +2141,88 @@ a {
     }
   }
 </style>
+<style>
+  .gp-coach-tick { color: var(--gold, #d7aa57); font-weight: 900; flex: none; }
+  .gp-coach-included { color: #efd29a; font-weight: 750; line-height: 1.5; text-align: center; margin: .65rem auto 0; max-width: 52ch; }
+  .gp-feature-section .gp-coach-feature { grid-column: 1 / -1; }
+  .gp-coach-feature .gp-coach-tick { width: 23px; text-align: center; }
+  .gp-personal-coaching { text-align: center; }
+  .gp-personal-coaching h2, .gp-personal-coaching .gp-section-intro { margin-inline: auto; }
+  .gp-coach-journey { width: min(100%, 42rem); margin: 1.5rem auto; padding: 0; list-style: none; text-align: left; }
+  .gp-coach-journey li { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: .65rem; padding: .85rem 0; border-top: 1px solid #d7aa5738; }
+  .gp-coach-number { color: var(--gold, #d7aa57); font-size: 1.2rem; font-weight: 900; }
+  .gp-coach-journey .fd-kicker { margin: 0 0 .25rem; }
+  .gp-coach-journey h3 { font-size: 1.05rem; }
+  .gp-coach-journey p:last-child { margin: .3rem 0 0; color: #d5cfc5; line-height: 1.5; }
+</style>
+<style>
+  .gp-coach-feature svg { flex: none; }
+  @media (min-width: 1024px) {
+    .gp-feature-section .gp-included { width: min(100%, 1180px); grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .gp-feature-section .gp-included li { grid-column: span 2; padding: .95rem; }
+    .gp-feature-section .gp-included li:nth-last-child(-n+2) { grid-column: span 3; }
+    .fd-page .gp-player-struggles > .fd-wrap { width: min(1180px, 94%); }
+    .gp-player-struggles .gp-struggle-list h3 { min-height: 3.6em; }
+    section[aria-labelledby="game-outcomes-title"] > .fd-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4.5rem);
+    }
+    .fd-page #game-outcomes-title { text-align: left; margin: 0; text-wrap: balance; }
+    section[aria-labelledby="game-outcomes-title"] .gp-outcome-list { margin: 0; width: auto; }
+    .gp-personal-coaching .gp-coach-journey {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: 100%;
+      margin-block: 2rem;
+      border-top: 1px solid #d7aa5755;
+    }
+    .gp-personal-coaching .gp-coach-journey li { padding: 1.2rem 1.15rem 0; border-top: 0; }
+    .gp-personal-coaching .gp-coach-journey li + li { border-left: 1px solid #d7aa5738; }
+  }
+  @media (min-width: 1240px) {
+    .gp-feature-section .gp-included { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .gp-feature-section .gp-included li,
+    .gp-feature-section .gp-included li:nth-last-child(-n+2) { grid-column: auto; }
+    .gp-feature-section .gp-included li { flex-direction: column; }
+  }
+</style>
+<style>
+  @media (min-width: 1024px) {
+    .fd-page .gp-intro-copy h1.gp-title {
+      display: grid;
+      justify-items: center;
+      width: 100%;
+      font-size: min(5.75vw, 76px);
+      font-size: min(6.35cqw, 76px);
+      text-align: center;
+    }
+    .gp-enquiry .gp-enquiry-fallback {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      margin: .5rem .3rem 0;
+    }
+    .gp-enquiry .gp-enquiry-fallback a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: .55rem 1rem;
+      border: 1px solid #d7aa5770;
+      border-radius: 999px;
+      background: #d7aa570b;
+      color: #edca85;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .gp-enquiry .gp-enquiry-fallback a:hover,
+    .gp-enquiry .gp-enquiry-fallback a:focus-visible {
+      background: #d7aa5722;
+      border-color: #d7aa57;
+    }
+  }
+</style>
 <main class="fd-page">
 <section class="gp-intro" aria-labelledby="game-plan-title">
   <div class="fd-wrap gp-intro-grid">
@@ -2148,7 +2230,7 @@ a {
       <p class="gp-program-name">THE G.A.M.E. PLAN</p>
       <h1 id="game-plan-title" class="gp-title"><span>TRANSFORM YOUR MINDSET</span> <span class="gold">TRANSFORM YOUR GAME</span></h1>
       <p class="gp-hero-description">A 2–4 week self-paced online mental performance program designed to help basketball athletes unlock confidence, composure and control.</p>
-      <p class="gp-audience">For basketball athletes aged 14+</p>
+      <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> 3 private video calls with Coach Jmole</p>
       <div class="gp-actions">
         <a class="button button-white" href="https://peakstateplaybook.circle.so/checkout/g-a-m-e-plan">START YOUR TRANSFORMATION</a>
         <a class="button gp-secondary" href="https://www.youtube.com/watch?v=v9vsRHCh0Dw" target="_blank" rel="noopener">WATCH A FREE LESSON</a>
@@ -2166,6 +2248,7 @@ a {
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg><div><strong>YOUR PERSONAL PLAYBOOK</strong><span>Physical and digital workbooks to reflect, develop and apply what you learn.</span></div></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM7 20v2m10-2v2m-2-10a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-3 0h5"/></svg><div><strong>THE PEAK STATE VAULT</strong><span>Game-day tools, guided audios and mental performance resources.</span></div></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6 20v-2a6 6 0 0 1 12 0v2M5 9a2 2 0 0 0 0 4m14-4a2 2 0 0 1 0 4M2 19v-1a4 4 0 0 1 2-3m18 4v-1a4 4 0 0 0-2-3"/></svg><div><strong>PRIVATE ATHLETE COMMUNITY</strong><span>Connect, share experiences and develop alongside other athletes.</span></div></li>
+        <li class="gp-coach-feature"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><div><strong>3 PRIVATE ONLINE COACHING SESSIONS</strong><span>Personal 1:1 video calls with Coach Jmole to guide your development, review your progress and apply what you learn.</span></div></li>
       </ul>
     </section>
 <section class="fd-section gp-struggles gp-player-struggles" aria-labelledby="game-struggles-title">
@@ -2265,6 +2348,18 @@ a {
     <p class="gp-pathway-note">Same program. Same content. Your choice of pace.</p>
   </div>
 </section>
+<section class="fd-section gp-personal-coaching" aria-labelledby="gp-coaching-title">
+  <div class="fd-wrap">
+    <h2 id="gp-coaching-title">Your journey.<br><span class="gold">Personally guided.</span></h2>
+    <p class="gp-section-intro">Train at your own pace with personal guidance from Coach Jmole. Three private 30-minute online video coaching sessions are included in your G.A.M.E. Plan.</p>
+    <ol class="gp-coach-journey">
+      <li><span class="gp-coach-number" aria-hidden="true">01</span><div><p class="fd-kicker">BEFORE YOU BEGIN</p><h3>SET YOUR FOUNDATION</h3><p>Identify your challenges, establish personal goals and understand where to focus throughout the program.</p></div></li>
+      <li><span class="gp-coach-number" aria-hidden="true">02</span><div><p class="fd-kicker">AFTER LEVEL 2</p><h3>REFINE YOUR APPROACH</h3><p>Review your progress, work through challenges and learn how to apply your mental performance tools during training and games.</p></div></li>
+      <li><span class="gp-coach-number" aria-hidden="true">03</span><div><p class="fd-kicker">AFTER LEVEL 4</p><h3>BUILD YOUR NEXT GAME PLAN</h3><p>Reflect on your development, reinforce your personal strategies and establish a clear plan for continued improvement.</p></div></li>
+    </ol>
+    <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> All 3 calls included at no extra cost</p>
+  </div>
+</section>
 <section class="fd-section gp-journey" id="how-game-works" aria-labelledby="game-journey-title">
   <div class="fd-wrap">
     <div class="fd-kicker">From joining to using it in games</div>
@@ -2349,11 +2444,11 @@ a {
   </div>
 </section>
 <section class="fd-section"><div class="fd-wrap"><div class="fd-guarantee"><div class="fd-kicker">Put the system into practice</div><h2>14-day<br><span class="gold">money-back guarantee</span></h2><p class="fd-intro">We want you to feel confident investing in your mental game. If the G.A.M.E. Plan isn't the right fit for you or your athlete, contact us within 14 days of purchase to request a full refund. There's no need to return your physical workbook.</p><details class="fd-details"><summary>How the guarantee works</summary><p>We want you to feel confident investing in your mental game. If the G.A.M.E. Plan isn't the right fit for you or your athlete, contact us within 14 days of purchase to request a full refund. There's no need to return your physical workbook.</p><p>To request a refund, email <a class="gold" href="mailto:info@peakstateplaybook.com?subject=G.A.M.E.%20Plan%20guarantee">info@peakstateplaybook.com</a> within your guarantee period.</p><p>This applies to A$699 upfront and four weekly payments of A$175. For instalments, the 14 days start from your first successful payment, not the final instalment. Subsequent payments do not restart the guarantee period.</p><p>If you qualify for a full refund, all payments already collected will be refunded and any remaining instalments will be cancelled. There's no need to return your physical workbook, even if you have completed exercises in it.</p><p>Following a full refund, access to the G.A.M.E. Plan, Vault, community and associated paid resources will end.</p><p>This guarantee is in addition to your rights under Australian Consumer Law.</p></details></div></div></section>
-<section class="fd-section fd-faq-section"><div class="fd-wrap"><div class="fd-center"><div class="fd-kicker">Your questions, answered</div><h2>Before you <span class="gold">begin</span></h2></div><div class="fd-faq fd-faq-columns"><details class="fd-details"><summary>What is The G.A.M.E. Plan, and who is it for?</summary><p>A complete basketball mental-performance system for players who want to develop confidence, composure and more consistent responses under pressure. Parents can use this page to understand the structured education, workbook and support their athlete receives.</p></details><details class="fd-details"><summary>How long does it take, and when do I get access?</summary><p>You get immediate access to the full G.A.M.E. Plan, Vault and community after purchase. Choose a suggested 2-week or 4-week pathway, or take longer if that suits you. Work through the lessons and workbook, then practice the tools around training and games. Allow time to apply the tools between lessons rather than rushing through the videos.</p></details><details class="fd-details"><summary>What is included in the core program?</summary><p>50 video lessons, the physical and digital workbook, Peak State Vault, guided audios, practical mental-performance tools, and access to the members’ community and support.</p></details><details class="fd-details"><summary>What is the Peak State Vault?</summary><p>A quick-access library of tools, worksheets and guided audios, so you can return to what you need without searching through the whole program.</p></details></div><details class="fd-more-questions"><summary>More questions <span aria-hidden="true">+</span></summary><div class="fd-faq-columns"><details class="fd-details"><summary>Is this designed for my child to complete independently? Can I support them?</summary><p>The lessons speak directly to the athlete and guide them through their own workbook. A parent can watch alongside them and discuss what they are learning, while the athlete writes their own answers and practices the tools.</p></details><details class="fd-details"><summary>What age or level is it best suited for?</summary><p>Designed for basketball players aged 14 and over who want to work on confidence, pressure, mistakes, preparation and response. If you are unsure whether it suits your athlete’s current level, email info@peakstateplaybook.com before purchasing.</p></details><details class="fd-details"><summary>How much time will they need each week?</summary><p>Allow approximately 3–4 hours per week for the 2-week pathway or 1.5–2 hours per week for the 4-week pathway. Both cover the same lessons and workbook exercises. Leave time to apply the tools at training and games, and adjust the pace around your schedule.</p></details><details class="fd-details"><summary>What if my child is already confident, or confidence is not the only issue?</summary><p>Confidence is one part of the system. The four levels also address identity, preparation, body, focus, language, responses to adversity and consistent standards. An athlete can work on these areas even when they already feel confident.</p></details><details class="fd-details"><summary>Is this therapy or basketball skills coaching?</summary><p>The core program teaches basketball mental-performance tools through lessons and workbook activities. It is not a therapy or psychology service. It focuses on how athletes prepare and respond in basketball.</p></details><details class="fd-details"><summary>What happens immediately after purchase?</summary><p>You receive access to the full program, Peak State Vault and members’ community. Begin with the Athlete Baseline Form, then follow the workbook sequence and matching videos. A physical workbook is sent to you, with digital workbook access also included.</p></details><details class="fd-details"><summary>Do we keep access after completing the program?</summary><p>Yes. You get lifetime access to the G.A.M.E. Plan and the Peak State Vault. You can revisit the lessons and use the Vault’s tools and resources whenever you need them, even after completing the program.</p></details><details class="fd-details"><summary>Is the workbook physical, digital or both?</summary><p>Both. A physical workbook is sent to you and a digital version is included. They support the video lessons with your own written reflections, routines and standards; they are part of the program rather than a separate optional extra.</p></details><details class="fd-details"><summary>How does the 14-day guarantee work?</summary><p>We want you to feel confident investing in your mental game. If the G.A.M.E. Plan isn't the right fit for you or your athlete, contact us within 14 days of purchase to request a full refund. There's no need to return your physical workbook.</p><p>To request a refund, email <a class="gold" href="mailto:info@peakstateplaybook.com?subject=G.A.M.E.%20Plan%20guarantee">info@peakstateplaybook.com</a> within your guarantee period.</p><p>This applies to A$699 upfront and four weekly payments of A$175. For instalments, the 14 days start from your first successful payment, not the final instalment. Subsequent payments do not restart the guarantee period.</p><p>If you qualify for a full refund, all payments already collected will be refunded and any remaining instalments will be cancelled. There's no need to return your physical workbook, even if you have completed exercises in it.</p><p>Following a full refund, access to the G.A.M.E. Plan, Vault, community and associated paid resources will end.</p><p>This guarantee is in addition to your rights under Australian Consumer Law.</p></details></div></details></div></section>
+<section class="fd-section fd-faq-section"><div class="fd-wrap"><div class="fd-center"><div class="fd-kicker">Your questions, answered</div><h2>Before you <span class="gold">begin</span></h2></div><div class="fd-faq fd-faq-columns"><details class="fd-details"><summary>What is The G.A.M.E. Plan, and who is it for?</summary><p>A complete basketball mental-performance system for players who want to develop confidence, composure and more consistent responses under pressure. Parents can use this page to understand the structured education, workbook and support their athlete receives.</p></details><details class="fd-details"><summary>How long does it take, and when do I get access?</summary><p>You get immediate access to the full G.A.M.E. Plan, Vault and community after purchase. Choose a suggested 2-week or 4-week pathway, or take longer if that suits you. Work through the lessons and workbook, then practice the tools around training and games. Allow time to apply the tools between lessons rather than rushing through the videos.</p></details><details class="fd-details"><summary>What is included in the core program?</summary><p>50 video lessons, the physical and digital workbook, Peak State Vault, guided audios, practical mental-performance tools, access to the members’ community and support, and three private 30-minute online video coaching sessions with Coach Jmole. The included sessions are arranged personally after enrolment and are separate from the free 20-minute pre-purchase consultation.</p></details><details class="fd-details"><summary>What is the Peak State Vault?</summary><p>A quick-access library of tools, worksheets and guided audios, so you can return to what you need without searching through the whole program.</p></details></div><details class="fd-more-questions"><summary>More questions <span aria-hidden="true">+</span></summary><div class="fd-faq-columns"><details class="fd-details"><summary>Is this designed for my child to complete independently? Can I support them?</summary><p>The lessons speak directly to the athlete and guide them through their own workbook. A parent can watch alongside them and discuss what they are learning, while the athlete writes their own answers and practices the tools.</p></details><details class="fd-details"><summary>What age or level is it best suited for?</summary><p>Designed for basketball players aged 14 and over who want to work on confidence, pressure, mistakes, preparation and response. If you are unsure whether it suits your athlete’s current level, email info@peakstateplaybook.com before purchasing.</p></details><details class="fd-details"><summary>How much time will they need each week?</summary><p>Allow approximately 3–4 hours per week for the 2-week pathway or 1.5–2 hours per week for the 4-week pathway. Both cover the same lessons and workbook exercises. Leave time to apply the tools at training and games, and adjust the pace around your schedule.</p></details><details class="fd-details"><summary>What if my child is already confident, or confidence is not the only issue?</summary><p>Confidence is one part of the system. The four levels also address identity, preparation, body, focus, language, responses to adversity and consistent standards. An athlete can work on these areas even when they already feel confident.</p></details><details class="fd-details"><summary>Is this therapy or basketball skills coaching?</summary><p>The core program teaches basketball mental-performance tools through lessons and workbook activities. It is not a therapy or psychology service. It focuses on how athletes prepare and respond in basketball.</p></details><details class="fd-details"><summary>What happens immediately after purchase?</summary><p>You receive access to the full program, Peak State Vault and members’ community. Begin with the Athlete Baseline Form, then follow the workbook sequence and matching videos. A physical workbook is sent to you, with digital workbook access also included.</p></details><details class="fd-details"><summary>Do we keep access after completing the program?</summary><p>Yes. You get lifetime access to the G.A.M.E. Plan and the Peak State Vault. You can revisit the lessons and use the Vault’s tools and resources whenever you need them, even after completing the program.</p></details><details class="fd-details"><summary>Is the workbook physical, digital or both?</summary><p>Both. A physical workbook is sent to you and a digital version is included. They support the video lessons with your own written reflections, routines and standards; they are part of the program rather than a separate optional extra.</p></details><details class="fd-details"><summary>How does the 14-day guarantee work?</summary><p>We want you to feel confident investing in your mental game. If the G.A.M.E. Plan isn't the right fit for you or your athlete, contact us within 14 days of purchase to request a full refund. There's no need to return your physical workbook.</p><p>To request a refund, email <a class="gold" href="mailto:info@peakstateplaybook.com?subject=G.A.M.E.%20Plan%20guarantee">info@peakstateplaybook.com</a> within your guarantee period.</p><p>This applies to A$699 upfront and four weekly payments of A$175. For instalments, the 14 days start from your first successful payment, not the final instalment. Subsequent payments do not restart the guarantee period.</p><p>If you qualify for a full refund, all payments already collected will be refunded and any remaining instalments will be cancelled. There's no need to return your physical workbook, even if you have completed exercises in it.</p><p>Following a full refund, access to the G.A.M.E. Plan, Vault, community and associated paid resources will end.</p><p>This guarantee is in addition to your rights under Australian Consumer Law.</p></details></div></details></div></section>
 <section class="fd-section fd-soft gp-enrol" id="investment" aria-labelledby="game-enrol-title">
   <div class="fd-wrap gp-enrol-inner">
     <h2 id="game-enrol-title">Join <span class="gold">The G.A.M.E. Plan</span></h2>
-    <p>Get immediate access to the full program, Vault and community. Your physical workbook is delivered to you.</p>
+    <p>Get immediate access to the full program, Vault and community. Your physical workbook is delivered to you. Three private 30-minute online video coaching sessions with Coach Jmole are included in your price.</p>
     <div class="gp-price">A$699</div>
     <p class="gp-payment-plan">Or <strong>4 weekly payments of A$175</strong></p>
     <a class="button button-white" href="https://peakstateplaybook.circle.so/checkout/g-a-m-e-plan">Get the G.A.M.E. Plan</a>
@@ -2389,7 +2484,7 @@ a {
       <li><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="11"/><path d="m8.5 13 3 3 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg><p>Get your questions answered</p></li>
     </ul>
     <div class="gp-actions">
-      <a class="button button-white" href="https://wa.me/61481100066?text=Hey%20Jarrod%21%20I%27m%20interested%20in%20the%20G.A.M.E.%20Plan%20and%20would%20love%20to%20organise%20a%20free%2020-minute%20call%20to%20learn%20more.%20When%20would%20you%20be%20available%3F">REQUEST A FREE 20-MINUTE CALL</a>
+      <a class="button button-white" href="https://wa.me/61481100066?text=Hey%20Jarrod%21%20I%27m%20interested%20in%20the%20G.A.M.E.%20Plan%20and%20would%20love%20to%20organise%20a%20free%2020-minute%20call%20to%20learn%20more.%20When%20would%20you%20be%20available%3F">REQUEST A FREE CALL</a>
     </div>
     <p class="gp-call-reassurance">No pressure. No obligation. Just a conversation.</p>
     <p class="gp-enquiry-fallback"><a class="gold" href="https://ig.me/m/peakstateplaybook">Prefer to message on Instagram?</a></p>
