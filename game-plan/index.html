@@ -2155,6 +2155,39 @@ a {
   .gp-coach-journey h3 { font-size: 1.05rem; }
   .gp-coach-journey p:last-child { margin: .3rem 0 0; color: #d5cfc5; line-height: 1.5; }
 </style>
+<style>
+  .gp-coach-feature svg { flex: none; }
+  @media (min-width: 1024px) {
+    .gp-feature-section .gp-included { width: min(100%, 1180px); grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .gp-feature-section .gp-included li { grid-column: span 2; padding: .95rem; }
+    .gp-feature-section .gp-included li:nth-last-child(-n+2) { grid-column: span 3; }
+    .fd-page .gp-player-struggles > .fd-wrap { width: min(1180px, 94%); }
+    .gp-player-struggles .gp-struggle-list h3 { min-height: 3.6em; }
+    section[aria-labelledby="game-outcomes-title"] > .fd-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4.5rem);
+    }
+    .fd-page #game-outcomes-title { text-align: left; margin: 0; text-wrap: balance; }
+    section[aria-labelledby="game-outcomes-title"] .gp-outcome-list { margin: 0; width: auto; }
+    .gp-personal-coaching .gp-coach-journey {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: 100%;
+      margin-block: 2rem;
+      border-top: 1px solid #d7aa5755;
+    }
+    .gp-personal-coaching .gp-coach-journey li { padding: 1.2rem 1.15rem 0; border-top: 0; }
+    .gp-personal-coaching .gp-coach-journey li + li { border-left: 1px solid #d7aa5738; }
+  }
+  @media (min-width: 1240px) {
+    .gp-feature-section .gp-included { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .gp-feature-section .gp-included li,
+    .gp-feature-section .gp-included li:nth-last-child(-n+2) { grid-column: auto; }
+    .gp-feature-section .gp-included li { flex-direction: column; }
+  }
+</style>
 <main class="fd-page">
 <section class="gp-intro" aria-labelledby="game-plan-title">
   <div class="fd-wrap gp-intro-grid">
@@ -2162,8 +2195,7 @@ a {
       <p class="gp-program-name">THE G.A.M.E. PLAN</p>
       <h1 id="game-plan-title" class="gp-title"><span>TRANSFORM YOUR MINDSET</span> <span class="gold">TRANSFORM YOUR GAME</span></h1>
       <p class="gp-hero-description">A 2–4 week self-paced online mental performance program designed to help basketball athletes unlock confidence, composure and control.</p>
-      <p class="gp-audience">For basketball athletes aged 14+</p>
-      <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> Includes 3 private 1:1 online video coaching sessions with Coach Jmole.</p>
+      <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> 3 private video calls with Coach Jmole</p>
       <div class="gp-actions">
         <a class="button button-white" href="https://peakstateplaybook.circle.so/checkout/g-a-m-e-plan">START YOUR TRANSFORMATION</a>
         <a class="button gp-secondary" href="https://www.youtube.com/watch?v=v9vsRHCh0Dw" target="_blank" rel="noopener">WATCH A FREE LESSON</a>
@@ -2181,7 +2213,7 @@ a {
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg><div><strong>YOUR PERSONAL PLAYBOOK</strong><span>Physical and digital workbooks to reflect, develop and apply what you learn.</span></div></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM7 20v2m10-2v2m-2-10a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-3 0h5"/></svg><div><strong>THE PEAK STATE VAULT</strong><span>Game-day tools, guided audios and mental performance resources.</span></div></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6 20v-2a6 6 0 0 1 12 0v2M5 9a2 2 0 0 0 0 4m14-4a2 2 0 0 1 0 4M2 19v-1a4 4 0 0 1 2-3m18 4v-1a4 4 0 0 0-2-3"/></svg><div><strong>PRIVATE ATHLETE COMMUNITY</strong><span>Connect, share experiences and develop alongside other athletes.</span></div></li>
-        <li class="gp-coach-feature"><span class="gp-coach-tick" aria-hidden="true">✓</span><div><strong>3 PRIVATE ONLINE COACHING SESSIONS</strong><span>Personal 1:1 video calls with Coach Jmole to guide your development, review your progress and apply what you learn.</span></div></li>
+        <li class="gp-coach-feature"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg><div><strong>3 PRIVATE ONLINE COACHING SESSIONS</strong><span>Personal 1:1 video calls with Coach Jmole to guide your development, review your progress and apply what you learn.</span></div></li>
       </ul>
     </section>
 <section class="fd-section gp-struggles gp-player-struggles" aria-labelledby="game-struggles-title">
@@ -2290,7 +2322,7 @@ a {
       <li><span class="gp-coach-number" aria-hidden="true">02</span><div><p class="fd-kicker">AFTER LEVEL 2</p><h3>REFINE YOUR APPROACH</h3><p>Review your progress, work through challenges and learn how to apply your mental performance tools during training and games.</p></div></li>
       <li><span class="gp-coach-number" aria-hidden="true">03</span><div><p class="fd-kicker">AFTER LEVEL 4</p><h3>BUILD YOUR NEXT GAME PLAN</h3><p>Reflect on your development, reinforce your personal strategies and establish a clear plan for continued improvement.</p></div></li>
     </ol>
-    <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> All three online coaching sessions included at no additional cost.</p>
+    <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> All 3 calls included at no extra cost</p>
   </div>
 </section>
 <section class="fd-section gp-journey" id="how-game-works" aria-labelledby="game-journey-title">
