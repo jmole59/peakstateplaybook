@@ -1,8 +1,8 @@
-import {CAMPS,CAMP_VENUES,CAMP_CAPACITY} from './camp-model.mjs';
+import {CAMPS,CAMP_VENUES,CAMP_CAPACITY} from './camp-model.mjs?v=january-2027';
 
-// Full blocks and Summer Passes are limited by their least available date.
+// Full blocks are limited by their least available date.
 export function spotsFor(campId,group,remaining){
- const camps=campId==='summer'?CAMPS:CAMPS.filter(c=>c.id===campId);
+ const camps=CAMPS.filter(c=>c.id===campId);
  const counts=camps.flatMap(c=>c.dates.map(date=>remaining?.[`${group}:${date}`]));
  if(!counts.length||counts.some(n=>!Number.isInteger(n)||n<0||n>CAMP_CAPACITY))return null;
  return Math.min(...counts);
@@ -24,7 +24,7 @@ export function showAvailability(root,data){
  });
  root.querySelectorAll('[data-camp-availability]').forEach(el=>{
   const count=data?.ok&&data.checkoutEnabled?spotsFor(el.dataset.campAvailability,el.dataset.campGroup,data.remaining):null;
-  el.textContent=data?.ok&&!data.checkoutEnabled?'Bookings opening soon':el.dataset.campAvailability==='summer'&&count===0?'Summer Pass sold out':spotLabel(count);
+  el.textContent=data?.ok&&!data.checkoutEnabled?'Bookings opening soon':spotLabel(count);
   el.dataset.availabilityState=count===0?'sold-out':count!==null&&count<=3?'low':'available';
  });
 }
