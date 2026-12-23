@@ -1889,7 +1889,55 @@ a {
  .fd-tool p{font-size:15px}
  .fd-page .fd-note{line-height:1.7}
 }
-</style><link rel="stylesheet" href="/assets/game-plan-landing.css?v=quote-controls"></head>
+</style><link rel="stylesheet" href="/assets/game-plan-landing.css?v=quote-controls"><style>
+#payment-choice {
+  box-sizing: border-box;
+  width: min(40rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+  border: 1px solid #d7aa57;
+  border-radius: 1rem;
+  background: linear-gradient(145deg, #211a10, #111 65%);
+  color: #fff;
+  box-shadow: 0 1rem 4rem #0009;
+}
+#payment-choice::backdrop { background: #000b; }
+#payment-choice h2 { margin: 0 2.4rem 1.25rem 0; font-size: clamp(1.35rem, 4vw, 2rem); line-height: 1.15; }
+#payment-choice .payment-close {
+  position: absolute;
+  top: .65rem;
+  right: .65rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #f0cc89;
+  font: 1.6rem/1 sans-serif;
+  cursor: pointer;
+}
+#payment-choice .payment-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+#payment-choice .payment-option {
+  display: grid;
+  align-content: start;
+  gap: .35rem;
+  padding: 1rem;
+  border: 1px solid #a08248;
+  border-radius: .65rem;
+  background: #171613;
+  color: #fff;
+  text-decoration: none;
+}
+#payment-choice .payment-option strong { color: #f0cc89; font-size: 1.25rem; }
+#payment-choice .payment-option small { color: #d6d2c9; }
+#payment-choice .payment-option:hover, #payment-choice .payment-close:hover { background: #332719; }
+#payment-choice :focus-visible { outline: 2px solid #f0cc89; outline-offset: 3px; }
+@media (max-width: 540px) {
+  #payment-choice .payment-options { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
 
 
 <body><header class="site-header"><div class="site-nav">
@@ -2232,7 +2280,7 @@ a {
       <p class="gp-hero-description">A 2–4 week self-paced online mental performance program designed to help basketball athletes unlock confidence, composure and control.</p>
       <p class="gp-coach-included"><span class="gp-coach-tick" aria-hidden="true">✓</span> 3 private video calls with Coach Jmole</p>
       <div class="gp-actions">
-        <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront">START YOUR TRANSFORMATION</a>
+        <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront" data-payment-choice aria-haspopup="dialog">START YOUR TRANSFORMATION</a>
         <a class="button gp-secondary" href="https://www.youtube.com/watch?v=v9vsRHCh0Dw" target="_blank" rel="noopener">WATCH A FREE LESSON</a>
       </div>
       <p class="gp-hero-price">$699 or <a href="https://app.peakstateplaybook.com/checkout/start?offer=weekly" style="text-decoration:underline;text-underline-offset:.18em">4 weekly payments of $175</a></p>
@@ -2451,7 +2499,7 @@ a {
     <p>Get immediate access to the full program, Vault and community. Your physical workbook is delivered to you. Three private 30-minute online video coaching sessions with Coach Jmole are included in your price.</p>
     <div class="gp-price">A$699</div>
     <p class="gp-payment-plan">Or <strong><a href="https://app.peakstateplaybook.com/checkout/start?offer=weekly" style="text-decoration:underline;text-underline-offset:.18em">4 weekly payments of A$175</a></strong></p>
-    <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront">Get the G.A.M.E. Plan</a>
+    <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront" data-payment-choice aria-haspopup="dialog">Get the G.A.M.E. Plan</a>
     <p class="gp-guarantee">14-day money-back guarantee.</p>
   </div>
 </section>
@@ -2469,7 +2517,7 @@ a {
       <li><span aria-hidden="true">✓</span><strong>Hold yourself to a higher standard</strong></li>
     </ul>
     <div class="gp-actions">
-      <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront">Get the G.A.M.E. Plan</a>
+      <a class="button button-white" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront" data-payment-choice aria-haspopup="dialog">Get the G.A.M.E. Plan</a>
     </div>
   </div>
 </section>
@@ -2491,6 +2539,37 @@ a {
     <p class="gp-enquiry-fallback">Prefer email? <a class="gold" href="mailto:info@peakstateplaybook.com?subject=G.A.M.E.%20Plan%20enquiry">Email Peak State Playbook</a>.</p>
   </div>
 </section>
+<dialog id="payment-choice" aria-labelledby="payment-choice-title">
+  <form method="dialog">
+    <button class="payment-close" aria-label="Close payment options" autofocus>×</button>
+  </form>
+  <h2 id="payment-choice-title">Choose your payment option</h2>
+  <div class="payment-options">
+    <a class="payment-option" href="https://app.peakstateplaybook.com/checkout/start?offer=upfront">
+      <span>Pay in full</span>
+      <strong>$699</strong>
+    </a>
+    <a class="payment-option" href="https://app.peakstateplaybook.com/checkout/start?offer=weekly">
+      <span>Pay in instalments</span>
+      <strong>4 weekly payments of $175</strong>
+      <small>$700 total</small>
+    </a>
+  </div>
+</dialog>
+<script>
+  (() => {
+    const paymentChoice = document.getElementById('payment-choice');
+    if (typeof paymentChoice.showModal !== 'function') return;
+
+    document.querySelectorAll('[data-payment-choice]').forEach((trigger) => {
+      trigger.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        paymentChoice.showModal();
+      });
+    });
+  })();
+</script>
 </main><footer class="site-footer"><div class="container">
 <div class="footer-top">
 <div><a class="footer-brand" href="/"><img src="/assets/gold-p-icon.svg" alt=""><strong>Peak State Playbook</strong></a>
